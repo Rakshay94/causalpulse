@@ -1,0 +1,9 @@
+{
+  "scenarios": 34,
+  "accuracy": 1.0,
+  "srm_detection_recall": 1.0,
+  "schema_adherence": 1.0,
+  "p50_ms": 8.73,
+  "p95_ms": 10.6,
+  "zero_500s_on_sparse": 1.0
+}
